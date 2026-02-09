@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550458344139",
+    "project_id": "cv-project-af48d",
+    "storage_bucket": "cv-project-af48d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550458344139:android:1147ddb3f999745dc3514e",
+        "android_client_info": {
+          "package_name": "com.example.cv_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqnumdXFOodDQ94r5SoQm4ctedYwbhhns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
